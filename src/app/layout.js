@@ -23,8 +23,8 @@ export default function RootLayout({ children }) {
             <Aside />
           </div>
           <div className='main-content'>
-            {children}
             <SearchForm />
+            {children}
           </div>
         </div>
       </body>

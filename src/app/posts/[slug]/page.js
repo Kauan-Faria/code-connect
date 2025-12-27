@@ -1,6 +1,7 @@
 import logger from "@/logger"
 import { remark } from 'remark';
 import html from 'remark-html';
+
 import styles from './page.module.css'
 import { CardPost } from "@/components/CardPost";
 import db from "../../../../prisma/db";
